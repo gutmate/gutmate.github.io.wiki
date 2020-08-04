@@ -1,4 +1,4 @@
-## 개행 기준 설정
+### 개행 기준 설정
 
 - 영문, 중문, 국문 모두 고려해서 가장 자연스러운 형태 
 
@@ -9,7 +9,7 @@ body {
 }
 ```
 
-## Q)IE10+에서 @keyframes가 실행되지 않을 때
+### Q)IE10+에서 @keyframes가 실행되지 않을 때
 
 @media query 내에서 @keyframes이 선언되었는지 확인한다.
 @media query 내에서 @keyframes이 선언되면 작동하지 않음.
