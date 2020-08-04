@@ -1,4 +1,4 @@
-# :books: Wiki pages
+# Wiki pages
 
 - [Git 사용법](Git-사용법)
 - [Git으로 디버깅 하기(git bisect)](Git으로-디버깅-하기(git-bisect))
