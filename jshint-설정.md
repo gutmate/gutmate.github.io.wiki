@@ -9,7 +9,7 @@
 
 or
 
-최상단에 `.jshintrc` 파일 생성
+프로젝트 최상단에 `.jshintrc` 파일 생성
 ```javascript
 {
     "esversion": 6
