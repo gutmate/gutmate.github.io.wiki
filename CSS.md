@@ -8,3 +8,9 @@ body {
     word-wrap: break-word;
 }
 ```
+
+## Q)IE10+에서 @keyframes가 실행되지 않을 때
+
+@media query 내에서 @keyframes이 선언되었는지 확인한다.
+@media query 내에서 @keyframes이 선언되면 작동하지 않음.
+@media query 내에서는 호출만 가능
