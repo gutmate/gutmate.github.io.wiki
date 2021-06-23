@@ -15,7 +15,7 @@ body {
 @media query 내에서 @keyframes이 선언되면 작동하지 않음.  
 @media query 내에서는 호출만 가능
 
-### image transform 뭉개짐처리(해결방안이 아님, 테스트 참고)
+### image transform 뭉개짐처리(해결방안이 아님, 작업할 때 해당 방법 참고)
 
 ```css
 img {
