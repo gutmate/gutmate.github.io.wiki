@@ -39,8 +39,7 @@ target-densitydpi 설정
 
 #### `align-items: stretch` IE에서 적용되지 않을 때
 
-`align-items: stretch`는 부모의 height영역 만큼 늘어나게 해주는데 `height`의 지정없이 `min-height` 속성으로만 높이가 잡혀있는 경우에는 IE에서 적용이 되지 않는다.<br>
-`height` 설정이 되어있는 경우에는 적용가능
+`align-items: stretch`는 부모의 height영역 만큼 늘어나게 해주는데 `height`의 지정없이 `min-height` 속성으로만 높이가 잡혀있는 경우에는 IE에서 적용이 되지 않는다.
 
 편법으로 아래와 같이 하면 적용이 가능하다.
 ```css
