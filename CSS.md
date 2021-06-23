@@ -23,3 +23,14 @@ img {
     image-rendering: pixelated;
 }
 ```
+
+```css
+img {
+    -webkit-perspective: 1;
+}
+```
+
+target-densitydpi 설정
+```html
+<meta name="viewport" content="target-densitydpi=device-dpi, user-scalable=0, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, width=device-width" />
+```
