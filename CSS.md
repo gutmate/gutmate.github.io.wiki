@@ -41,10 +41,10 @@ target-densitydpi 설정
 
 `align-items: stretch`는 부모의 height영역 만큼 늘어나게 해주는데 `height`의 지정없이 `min-height` 속성으로만 높이가 잡혀있는 경우에는 IE에서 적용이 되지 않는다.
 
-편법으로 아래와 같이 하면 적용이 가능하다.
+편법으로 아래와 같이 height를 지정해두면 적용이 가능하다.
 ```css
 .flex-container {
-    min-height: calc(100% - 50px);
+    min-height: 100%;
     height: 0;
 }
 ```
