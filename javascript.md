@@ -1,4 +1,4 @@
-## `Object`
+### `Object`
 
 ```javascript
 const data = {
@@ -11,3 +11,4 @@ const data = {
 Object.keys(data); // ["key1", "key2", "key3", "key4"] IE 10+
 Object.values(data); // ["value1", "value2", "value3", "value4"] :: not workinkg IE
 ```
+---
