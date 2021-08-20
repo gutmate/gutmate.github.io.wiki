@@ -1,0 +1,13 @@
+## `Object`
+
+```javascript
+const data = {
+    "key1": "value1",
+    "key2": "value2",
+    "key3": "value3",
+    "key4": "value4"
+}
+
+Object.keys(data); // ["key1", "key2", "key3", "key4"] IE 10+
+Object.values(data); // ["value1", "value2", "value3", "value4"] :: not workinkg IE
+```
