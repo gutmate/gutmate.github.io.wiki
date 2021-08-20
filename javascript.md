@@ -17,6 +17,6 @@ Object.values(data); // ["value1", "value2", "value3", "value4"] :: not workinkg
 ```javascript
 const valuesData = Object.keys(data).map(function(key){
     return data[key];
-});
+}); // ["value1", "value2", "value3", "value4"]
 ```
 ---
