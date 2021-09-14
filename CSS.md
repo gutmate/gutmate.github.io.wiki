@@ -56,3 +56,19 @@ target-densitydpi 설정
     height: 0;
 }
 ```
+
+---
+### input checkbox readonly 처리
+input뒤에 label 위치할 때
+```html
+<input type="checkbox" id="checkbox" readonly>
+<label for="checkbox">체크박스</label>
+```
+```css
+input[type="checkbox"]:read-only+label {
+    pointer-events: none;
+}
+input[type="checkbox"][readonly]+label {
+    pointer-events: none;
+}
+```
