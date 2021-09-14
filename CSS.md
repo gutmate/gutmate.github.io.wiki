@@ -65,9 +65,6 @@ input뒤에 label 위치할 때
 <label for="checkbox">체크박스</label>
 ```
 ```css
-input[type="checkbox"]:read-only+label {
-    pointer-events: none;
-}
 input[type="checkbox"][readonly]+label {
     pointer-events: none;
 }
