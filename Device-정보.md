@@ -21,3 +21,5 @@ Nexus 7 (2013)|600 x 960|1200 x 1920
 Nexus 9|768 x 1024|1536 x 2048
 Samsung Galaxy Tab 10|800 x 1280|800 x 1280
 Chromebook Pixel|1280 x 850|2560 x 1700
+
+추가 정보(https://wisesilver.tistory.com/20)
