@@ -69,3 +69,26 @@ input[type="checkbox"][readonly]+label {
     pointer-events: none;
 }
 ```
+
+---
+### 확장자명을 유지하면서 파일명만 말줄임 표시(Flexbox)
+```html
+<div class="filename">
+    <span class="filename__base">this-file-has-a-really-really-really-long-filename.</span>
+    <span class="filename__extension">pdf</span>
+</div>
+```
+```css
+.filename {
+    display: flex;
+    min-width: 0;
+}
+.filename__base {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+.filename__extension {
+    flex-shrink: 0;
+}
+```
