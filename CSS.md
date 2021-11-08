@@ -12,8 +12,6 @@ body {
 ```
 > https://codepen.io/witblog/full/yXOxmB/
 
-
-
 ---
 ### Q)IE10+에서 @keyframes가 실행되지 않을 때
 
@@ -109,8 +107,8 @@ input[type="checkbox"][readonly]+label {
     display: flex;
 }
 .flex-item:nth-child(1) {
-    width: 100px;
     flex-shrink: 0;
+    width: 100px;
 }
 .flex-item:nth-child(1) {
     flex: 1 1 auto;
