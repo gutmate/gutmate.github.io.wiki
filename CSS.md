@@ -100,8 +100,8 @@ input[type="checkbox"][readonly]+label {
 
 ```html
 <div class="flex-container">
-	<div class="flex-item"></div>
-	<div class="flex-item"></div>
+    <div class="flex-item"></div>
+    <div class="flex-item"></div>
 </div>
 ```
 ```css
