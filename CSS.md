@@ -111,8 +111,8 @@ input[type="checkbox"][readonly]+label {
     width: 100px;
 }
 .flex-item:nth-child(1) {
-    flex: 1 1 auto;
-    flex-basis: 0; /* IE11 */
+    flex: 1 1 0px;
+    /* flex-basis: 0; */ /* IE11 */
     min-width: 0; /* Chrome */
 }
 ```
