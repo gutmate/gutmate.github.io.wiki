@@ -92,3 +92,30 @@ input[type="checkbox"][readonly]+label {
     flex-shrink: 0;
 }
 ```
+
+---
+### Flexbox 에서 특수문자 개행되지 않을 때
+
+`flex-basis: 0`, `min-width: 0` 필요
+
+```html
+<div class="flex-container">
+	<div class="flex-item"></div>
+	<div class="flex-item"></div>
+</div>
+```
+```css
+.flex-container {
+    display: flex;
+}
+.flex-item:nth-child(1) {
+    width: 100px;
+    flex-shrink: 0;
+}
+.flex-item:nth-child(1) {
+    flex: 1 1 auto;
+    flex-basis: 0; /* IE11 */
+    min-width: 0; /* Chrome */
+}
+```
+
