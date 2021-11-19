@@ -111,7 +111,7 @@ input[type="checkbox"][readonly]+label {
     width: 100px;
 }
 .flex-item:nth-child(1) {
-    flex: 1 1 0px;
+    flex: 1 1 0px; /* IE11, Chrome 공통으로 적용, IE11는 0px이라고 단위까지 적어야 적용 가능 */
     /* flex-basis: 0; */ /* IE11 */
     min-width: 0; /* Chrome */
 }
