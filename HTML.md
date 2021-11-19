@@ -16,4 +16,13 @@
 
 ```html
 <input type="text" name="lname" placeholder="주소">
+<input type="text" name="lname" placeholder="해주세요"> <!-- 초성 ㅈㅅ이 들어가서 주소와 동일한 기능을 하는 것으로 보임 -->
 ```
+
+#### 자동완성을 원하지 않을 때 방법
+
+문자 사이에 공백으로 인식되지만 넓이가 0인 &#xFEFF; 넣어서 처리
+사용자가 볼 때에는 "주소" 로 보이지만 브라우저가 해석할 때에는 "주 소" 로 해석 됨
+
+<input type="text" name="lname" placeholder="주&#xFEFF;소">
+
