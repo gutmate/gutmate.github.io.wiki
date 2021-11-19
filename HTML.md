@@ -21,7 +21,7 @@
 <input type="text" placeholder="입력해주세요(이름)"> <!-- 이름 제안 표기 // 중복으로 제안 문자가 들어갈 경우 나중에 쓰인 문자에 대한 것으로 제안 -->
 ```
 
-2개 모두 적용되었을 경우 name 값이 우선순위가 있는 것으로 보임
+`name`, `placeholder` 모두 적용되었을 경우 name 값이 우선순위가 있는 것으로 보임
 
 ```html
 <input type="text" name="lname" placeholder="주소"> <!-- Last name 제안 표기 -->
