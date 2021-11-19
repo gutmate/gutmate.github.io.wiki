@@ -33,6 +33,6 @@
 사용자가 볼 때는 "주소" 로 보이지만 브라우저가 해석할 때는 "주 소" 로 해석되어서 자동완성 제안이 뜨지 않음
 
 ```html
-<input type="text" name="lname" placeholder="주&#xFEFF;소">
+<input type="text" placeholder="주&#xFEFF;소">
 ```
 
