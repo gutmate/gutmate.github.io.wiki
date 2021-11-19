@@ -11,7 +11,6 @@
 <input type="text" placeholder="주소"> <!-- 주소 제안 표기 -->
 <input type="text" placeholder="전화번호"> <!-- 전화번호 제안 표기 -->
 <input type="text" placeholder="이름을 입력해주세요"> <!-- 주소 제안 표기 --><!-- 초성 ㅈㅅ이 들어가서 주소와 동일한 기능을 하는 것으로 보임 -->
-<input type="text" placeholder="이름을 입력해주세요"> <!-- 초성 ㅈㅅ이 들어가서 주소와 동일한 기능을 하는 것으로 보임 -->
 ```
 
 특수한 경우
