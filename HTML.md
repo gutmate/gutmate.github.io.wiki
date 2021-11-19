@@ -1,4 +1,4 @@
-### mobile Safari input name 혹은 placeholder 값에 따른 키보드 자동완성 종류
+### mobile Safari input name 혹은 placeholder 값에 따른 키보드 자동완성 제안 종류
 
 ```html
 <input type="text" name="">
@@ -22,7 +22,7 @@
 #### 자동완성을 원하지 않을 때 방법
 
 문자 사이에 공백으로 인식되지만 넓이가 0인 `&#xFEFF;` 넣어서 처리  
-사용자가 볼 때는 "주소" 로 보이지만 브라우저가 해석할 때는 "주 소" 로 해석 됨
+사용자가 볼 때는 "주소" 로 보이지만 브라우저가 해석할 때는 "주 소" 로 해석되어서 자동완성 제안이 뜨지 않음
 
 ```html
 <input type="text" name="lname" placeholder="주&#xFEFF;소">
